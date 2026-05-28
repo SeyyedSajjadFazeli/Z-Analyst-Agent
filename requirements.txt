@@ -1,0 +1,19 @@
+# Telegram Bot Framework
+aiogram>=3.0.0
+
+# Google AI Studio SDK
+google-generativeai>=0.5.0
+
+# Data Analysis & Processing
+pandas
+openpyxl
+
+# Visualization & Charts
+matplotlib
+seaborn
+
+# Environment Variables Management
+python-dotenv
+
+# Async Utils
+asyncio
